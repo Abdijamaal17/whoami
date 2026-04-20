@@ -22,12 +22,12 @@ $ whoami
 
 ## Background
 
-I started in IT because I wanted to understand how systems work — not just use them.
+I started in IT because I wanted to understand how systems work  not just use them.
 That curiosity pushed me toward offensive security: breaking things apart to understand them from the inside.
 
 I study IT at Kristiania University College in Oslo while actively doing bug bounty research on HackerOne and building my own security tooling.
 
-My approach: **hands-on first, theory second.** I learn by doing — real targets, real reports, real results.
+My approach: **hands-on first, theory second.** I learn by doing real targets, real reports, real results.
 
 ---
 
@@ -49,7 +49,7 @@ My approach: **hands-on first, theory second.** I learn by doing — real target
 ## What I Do
 
 ### Bug Bounty
-I hunt on HackerOne with a focus on web applications — particularly crypto exchanges and fintech platforms.
+I hunt on HackerOne with a focus on web applications particularly crypto exchanges and fintech platforms.
 
 My process: deep recon, map the full attack surface, manual testing, responsible disclosure.
 
@@ -78,7 +78,7 @@ OS:         Kali Linux, Ubuntu
 
 ## Mindset
 
-> *"I like understanding how things break — and then writing tools to find those weaknesses faster."*
+> *"I like understanding how things break and then writing tools to find those weaknesses faster."*
 
 Security is not just about finding vulnerabilities.
 It is about understanding systems deeply enough to think like an attacker and communicate like a professional.
